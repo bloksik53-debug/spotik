@@ -16,4 +16,4 @@ function App(){
 }
 
 // Экспортируем компонент App, чтобы его можно было использовать в других файлах 
-export default App;
+export default App;   
